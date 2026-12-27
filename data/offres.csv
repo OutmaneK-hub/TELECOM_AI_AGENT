@@ -1,0 +1,37 @@
+operateur;type;nom;prix;taxe;details;source;page
+Orange;mobile;Forfait Orange Pro 6h;59;TTC;6H voix, 6 Go, 100 SMS. Appels illimités vers numéros Orange et appels/SMS illimités entre collaborateurs (à l'épuisement du volume heure);orange_b2b.pdf;1
+Orange;mobile;Forfait Orange Pro 15h;99;TTC;15H voix, 15 Go, 500 SMS. Appels illimités vers numéros Orange et appels/SMS illimités entre collaborateurs (à l'épuisement du volume heure);orange_b2b.pdf;1
+Orange;mobile;Forfait Orange Pro 22h;149;TTC;22H voix, 22 Go, 500 SMS. Appels illimités vers numéros Orange et appels/SMS illimités entre collaborateurs (à l'épuisement du volume heure);orange_b2b.pdf;1
+Orange;mobile;Forfait Orange Pro 31h;199;TTC;31H voix, 31 Go, 1000 SMS. Appels illimités vers numéros Orange et appels/SMS illimités entre collaborateurs (à l'épuisement du volume heure);orange_b2b.pdf;1
+Orange;mobile;Illimité Pro National;199;TTC;Appels et SMS nationaux illimités, 25 Go. Hors numéros spéciaux et surtaxés;orange_b2b.pdf;1
+Orange;mobile;Illimité Pro National+;299;TTC;Appels et SMS nationaux illimités, internet illimité. Hors numéros spéciaux et surtaxés;orange_b2b.pdf;1
+Orange;mobile;Illimité Pro Silver;399;TTC;Appels et SMS nationaux et internationaux Z1 illimités, +1H roaming, 65 Go. Hors numéros spéciaux et surtaxés;orange_b2b.pdf;1
+Orange;mobile;Illimité Pro Gold;499;TTC;Appels et SMS nationaux et internationaux Z1 illimités, +1H roaming, internet illimité +1 Go roaming. Hors numéros spéciaux et surtaxés;orange_b2b.pdf;1
+Orange;mobile;Illimité Pro Premium;649;TTC;Appels et SMS nationaux et internationaux Z1 illimités, +2H roaming, internet illimité +2 Go roaming. Hors numéros spéciaux et surtaxés;orange_b2b.pdf;1
+Orange;data mobile;Forfait Pro Connect 11;59;TTC;11 Go, 1H national, réseaux sociaux illimités après épuisement du forfait internet;orange_b2b.pdf;1
+Orange;data mobile;Forfait Pro Connect 25;99;TTC;25 Go, 2H national, réseaux sociaux illimités après épuisement du forfait internet;orange_b2b.pdf;1
+Orange;data mobile;Forfait Pro Connect 40;149;TTC;40 Go, 4H national, réseaux sociaux illimités après épuisement du forfait internet;orange_b2b.pdf;1
+Orange;data mobile;Forfait Pro Connect 50;199;TTC;50 Go, 10H national, réseaux sociaux illimités après épuisement du forfait internet;orange_b2b.pdf;1
+Orange;pass;Pass National mobile (recharge);10;TTC;"1H 10 Dh (7 jours) ; 3H 25 Dh (30 jours)";orange_b2b.pdf;1
+Orange;pass;Pass Internet (recharge);10;TTC;"1 Go 10 Dh (7 jours) ; 2 Go 25, 5 Go 50, 10 Go 100 Dh (30 jours)";orange_b2b.pdf;1
+Orange;pass;Pass International (recharge);25;TTC;1H 25 Dh (30 jours);orange_b2b.pdf;1
+Orange;pass;Recharge Flex;5;TTC;À partir de 5 Dh : internet, voix, international, SMS;orange_b2b.pdf;1
+Orange;pass;Pass Roaming;100;TTC;"30 jours : 1H 100 Dh ; 1 Go 100 ; 2 Go 200 ; 1H+1Go+100 SMS 150 ; 3H+3Go+300 SMS 300 Dh";orange_b2b.pdf;1
+Orange;internet 4G;Business Box 4G+;249;TTC;Wi-Fi 4G : 70 Go jusqu'à 12 Mbps, puis 2 Mbps de 18h à 8h (12 Mbps de 8h à 18h). 2H30 mobiles nationaux et international Z1. IP fixe 30 Dh/mois. Mise en service 249 Dh. Routeur 0 Dh (engagement 24 mois) ou 699 Dh, téléphone 199 Dh. Appels illimités vers fixes nationaux et numéros de l'entreprise. Antivirus Himaya 29 Dh/mois;orange_b2b.pdf;2
+Orange;internet 4G;Business Box 4G Premium;349;TTC;Wi-Fi 4G illimité jusqu'à 30 Mbps. 10H national et international Z1. IP fixe gratuite à la demande. Mise en service 249 Dh. Routeur 0 Dh (engagement 24 mois) ou 699 Dh, téléphone 199 Dh. Appels illimités vers fixes nationaux et numéros de l'entreprise. Antivirus Himaya 29 Dh/mois;orange_b2b.pdf;2
+Orange;internet fixe;Business Box Fixe;249;TTC;Internet illimité jusqu'à 12 Mbps, ligne fixe 05, 2H30 mobiles nationaux, IP fixe 30 Dh/mois, mise en service 249 Dh, plug and play. Routeur 0 Dh (24 mois) ou 699 Dh, téléphone 199 Dh. Villes éligibles, débits non garantis. Appels illimités vers fixes nationaux et numéros de l'entreprise. Antivirus Himaya 29 Dh/mois;orange_b2b.pdf;2
+Orange;internet fixe;Business Box Fixe+;349;TTC;Internet illimité jusqu'à 30 Mbps, ligne fixe 05, 10H national et international Z1, IP fixe gratuite, mise en service 0 Dh, installation par experts, engagement 24 mois. Villes éligibles, débits non garantis. Appels illimités vers fixes nationaux et numéros de l'entreprise. Antivirus Himaya 29 Dh/mois;orange_b2b.pdf;2
+Orange;fibre;Business Box Fibre 20 Méga;249;TTC;Jusqu'à 20 Mbps, 2H vers mobiles nationaux et international Z1, appels illimités vers fixes nationaux et numéros Orange de l'entreprise. Installation 150 Dh, routeur 99 Dh;orange_b2b.pdf;2
+Orange;fibre;Business Box Fibre 50 Méga;349;TTC;Jusqu'à 50 Mbps, 3H vers mobiles nationaux et international Z1, appels illimités vers fixes nationaux et numéros Orange de l'entreprise. Installation 150 Dh, routeur 0 Dh;orange_b2b.pdf;2
+Orange;fibre;Business Box Fibre 100 Méga;449;TTC;Jusqu'à 100 Mbps, 4H vers mobiles nationaux et international Z1, appels illimités vers fixes nationaux et numéros Orange de l'entreprise. Installation 150 Dh, routeur 0 Dh;orange_b2b.pdf;2
+Orange;fibre;Business Box Fibre 200 Méga;649;TTC;Jusqu'à 200 Mbps, 6H vers mobiles nationaux et international Z1, appels illimités vers fixes nationaux et numéros Orange de l'entreprise. Installation 150 Dh, routeur 0 Dh;orange_b2b.pdf;2
+Orange;pass fixe;Pass fixes (7 jours);20;TTC;"National 2H 25 Dh ; International 30 min : Amérique 20, Europe 20, Moyen-Orient 50, Afrique 100 Dh";orange_b2b.pdf;2
+Orange;wifi pro;WiFi Pro Connect;159;TTC;À partir de. 1 à 4 bornes, 1 réseau Wi-Fi, installation, équipement, câblage, RUN;orange_b2b.pdf;3
+Orange;wifi pro;WiFi Pro Connect Plus;249;TTC;À partir de. Connect + portail captif, management et reporting, 1 mode d'authentification;orange_b2b.pdf;3
+Orange;M2M;Machine-to-machine national;;TTC;Prix non indiqué. Internet illimité (jusqu'à 256 Kbps), SMS intra-flotte illimités + 50 SMS;orange_b2b.pdf;3
+Orange;M2M;Machine-to-machine national & roaming;;TTC;Prix non indiqué. National + 20 Mo et 20 SMS en roaming (zones 1 à 5);orange_b2b.pdf;3
+Orange;fax;Smart Fax;99;TTC;Numéro 05, envoi illimité fax nationaux, réception illimitée, sans engagement. Réservé aux clients Business Box Fixe ou Fibre;orange_b2b.pdf;3
+Orange;sécurité;Pack Himaya;199;TTC;Antivirus, contrôle applicatif, filtrage web, reporting mensuel, essai gratuit 1 mois;orange_b2b.pdf;4
+Orange;cloud;Google Workspace Business Starter;59;HT;Mail pro, nom de domaine offert, 30 Go/utilisateur, 100 participants, MDM intermédiaire;orange_b2b.pdf;4
+Orange;cloud;Google Workspace Business Standard;115;HT;Mail pro, nom de domaine offert, 2 To/utilisateur partagés, 150 participants, MDM intermédiaire;orange_b2b.pdf;4
+Orange;cloud;Google Workspace Business Plus;175;HT;Mail pro, nom de domaine offert, 5 To/utilisateur partagés, 250 participants, Vault, MDM avancé;orange_b2b.pdf;4
